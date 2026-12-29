@@ -1,0 +1,528 @@
+{
+  "sites": [
+    {
+      "key": "jk_javhd_today",
+      "name": "【日韩】JAVHD",
+      "type": 3,
+      "api": "./javhd_today.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "api": "./missav.py",
+      "changeable": 1,
+      "ext": "https://missav.ws,https://missav.ai,https://missav123.com,https://missav.live,https://123av.com",
+      "filterable": 0,
+      "key": "missav",
+      "name": "【日韩】MissAV",
+      "quickSearch": 1,
+      "searchable": 1,
+      "type": 3
+    },
+    {
+      "api": "./cableav.py",
+      "changeable": 1,
+      "ext": "https://cableav.video,https://www.cableav.video",
+      "filterable": 0,
+      "key": "cableav",
+      "name": "【日韩】CableAV",
+      "quickSearch": 1,
+      "searchable": 1,
+      "type": 3
+    },
+    {
+      "api": "./jable.py",
+      "changeable": 1,
+      "ext": "https://jable.tv,https://en.jable.tv,https://jp.jable.tv",
+      "filterable": 0,
+      "key": "jable",
+      "name": "【日韩】Jable",
+      "quickSearch": 1,
+      "searchable": 1,
+      "type": 3
+    },
+    {
+      "key": "jk_javguru",
+      "name": "【日韩】JavGuru",
+      "type": 3,
+      "api": "./javguru.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "jk_koreanpornmovie",
+      "name": "【日韩】KPMovie",
+      "type": 3,
+      "api": "./koreanpornmovie.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "jk_7mmtv",
+      "name": "【日韩】7MMTV",
+      "type": 3,
+      "api": "./7mmtv.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "jk_123av",
+      "name": "【日韩】123AV",
+      "type": 3,
+      "api": "./123av.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "jk_javseen",
+      "name": "【日韩】JAVSeen",
+      "type": 3,
+      "api": "./javseen.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "fanhao",
+      "name": "【日韩】番号",
+      "type": 3,
+      "api": "./fanhao.py",
+      "ext": "http://fhapi9.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "jk_javtiful",
+      "name": "【日韩】Javtiful",
+      "type": 3,
+      "api": "./javtiful.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "cnkongbujie",
+      "name": "【国产】恐怖姐",
+      "type": 3,
+      "api": "./cn_kongbujie.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "saguoji",
+      "name": "【国产】SA国际",
+      "type": 3,
+      "api": "./saguoji.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1,
+      "ext": "https://91md.me/api.php/provide/vod/"
+    },
+    {
+      "key": "tianmei",
+      "name": "【国产】天美",
+      "type": 3,
+      "api": "./tianmei.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "guodong",
+      "name": "【国产】果冻",
+      "type": 3,
+      "api": "./guodong.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "madou",
+      "name": "【国产】麻豆",
+      "type": 3,
+      "api": "./madou.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1,
+      "ext": "https://91md.me/api.php/provide/vod/"
+    },
+    {
+      "key": "cn97media",
+      "name": "【国产】97影视",
+      "type": 3,
+      "api": "./cn_97.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "mitao",
+      "name": "【国产】蜜桃",
+      "type": 3,
+      "api": "./mitao.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1,
+      "ext": "https://91md.me/api.php/provide/vod/"
+    },
+    {
+      "key": "cntaose",
+      "name": "【国产】桃色吧",
+      "type": 3,
+      "api": "./cn_taose.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "api": "./tangxin.py",
+      "changeable": 1,
+      "ext": "{\"cookie\":\"\",\"token\":\"\",\"base\":\"https://tangxinvlog.app\"}",
+      "filterable": 0,
+      "key": "tangxin",
+      "name": "【国产】糖心",
+      "quickSearch": 1,
+      "searchable": 1,
+      "type": 3
+    },
+    {
+      "key": "cn51media",
+      "name": "【国产】51传媒",
+      "type": 3,
+      "api": "./cn_51media.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "tuzixiansheng",
+      "name": "【国产】兔子",
+      "type": 3,
+      "api": "./tuzixiansheng.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1,
+      "ext": "https://91md.me/api.php/provide/vod/"
+    },
+    {
+      "key": "jingdong",
+      "name": "【国产】精东",
+      "type": 3,
+      "api": "./jingdong.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1,
+      "ext": "https://91md.me/api.php/provide/vod/"
+    },
+    {
+      "key": "xingba",
+      "name": "【国产】杏吧",
+      "type": 3,
+      "api": "./xingba.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1,
+      "ext": "https://91md.me/api.php/provide/vod/"
+    },
+    {
+      "key": "xingkong",
+      "name": "【国产】星空",
+      "type": 3,
+      "api": "./xingkong.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1,
+      "ext": "https://91md.me/api.php/provide/vod/"
+    },
+    {
+      "key": "cms_hsck",
+      "name": "【资源】黄色",
+      "type": 3,
+      "api": "./cms_hsck.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "cms_avdb",
+      "name": "【资源】AVDB",
+      "type": 3,
+      "api": "./cms_avdb.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "cms_senlin",
+      "name": "【资源】森林",
+      "type": 3,
+      "api": "./cms_senlin.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "cms_xiaoji",
+      "name": "【资源】小鸡",
+      "type": 3,
+      "api": "./cms_xiaoji.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "cms_yutu",
+      "name": "【资源】玉兔",
+      "type": 3,
+      "api": "./cms_yutu.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "shayu",
+      "name": "【资源】鲨鱼",
+      "type": 3,
+      "api": "./shayu.py",
+      "ext": "https://shayuapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "cms_huangav",
+      "name": "【资源】黄AV",
+      "type": 3,
+      "api": "./cms_huangav.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "cms_dadi",
+      "name": "【资源】大地",
+      "type": 3,
+      "api": "./cms_dadi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "cms_91md",
+      "name": "【资源】91麻豆",
+      "type": 3,
+      "api": "./cms_91md.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "cms_xingye",
+      "name": "【资源】星夜",
+      "type": 3,
+      "api": "./cms_xingye.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "lebo",
+      "name": "【资源】乐播",
+      "type": 3,
+      "api": "./lebo.py",
+      "ext": "https://lbapi9.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "naixiangxiang",
+      "name": "【资源】奶香香",
+      "type": 3,
+      "api": "./naixiangxiang.py",
+      "ext": "https://Naixxzy.com/api.php/provide/vod",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "155",
+      "name": "【资源】155",
+      "type": 1,
+      "api": "https://155api.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "header": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36"
+      }
+    },
+    {
+      "key": "aosika",
+      "name": "【资源】奥斯卡",
+      "type": 3,
+      "api": "./aosika.py",
+      "ext": "https://aosikazy.com/api.php/provide/vod",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "jkun",
+      "name": "【资源】JKUN",
+      "type": 3,
+      "api": "./jkun.py",
+      "ext": "https://jkunzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "lajiao",
+      "name": "【资源】辣椒",
+      "type": 3,
+      "api": "./lajiao.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1,
+      "ext": "https://apilj.com"
+    },
+    {
+      "key": "fanqie",
+      "name": "【资源】番茄",
+      "type": 3,
+      "api": "./fanqie.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1,
+      "ext": "https://fqzy.me,https://www.fqzy.me"
+    },
+    {
+      "key": "jingpin",
+      "name": "【资源】精品",
+      "type": 3,
+      "api": "./jingpin.py",
+      "ext": "https://www.jingpinx.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "huangse_zipai",
+      "name": "【素人】国产自拍",
+      "type": 3,
+      "api": "./huangse_zipai.py",
+      "ext": "https://hsckzy888.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "yuenan_zipai",
+      "name": "【素人】越南自拍",
+      "type": 3,
+      "api": "./yuenan_zipai.py",
+      "ext": "https://api.vnzyz.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "senlin_suren",
+      "name": "【素人】森林自拍",
+      "type": 3,
+      "api": "./senlin_suren.py",
+      "ext": "https://slapibf.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "xiaoji_zipai",
+      "name": "【素人】小鸡特摄",
+      "type": 3,
+      "api": "./xiaoji_zipai.py",
+      "ext": "https://api.xiaojizy.live/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "ckbaihuo_zipai",
+      "name": "【素人】CK自拍",
+      "type": 3,
+      "api": "./ckbaihuo_zipai.py",
+      "ext": "https://ckbh1.xyz/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "taohua_suren",
+      "name": "【素人】桃花素人",
+      "type": 3,
+      "api": "./taohua_suren.py",
+      "ext": "https://thzy1.me/api.php/provide/vod",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "changeable": 1
+    },
+    {
+      "key": "ziwei_search",
+      "name": "【集合】自慰搜索",
+      "type": 3,
+      "api": "./ziwei_search.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    }
+  ],
+  "parses": [],
+  "lives": []
+}
